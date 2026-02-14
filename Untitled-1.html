@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHRONOS | Watches, Glasses & Premium Accessories</title>
+    <meta name="description" content="Premium watches, sunglasses, and accessories. Free shipping. Seasonal offers and discounts.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Animated background -->
+    <div class="bg-animation">
+        <div class="bg-shape bg-shape-1"></div>
+        <div class="bg-shape bg-shape-2"></div>
+        <div class="bg-shape bg-shape-3"></div>
+        <div class="bg-shape bg-shape-4"></div>
+        <div class="bg-shape bg-shape-5"></div>
+        <div class="bg-grid"></div>
+    </div>
+
+    <!-- Top bar: free shipping + contact -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <span class="free-shipping"><i class="fas fa-truck"></i> Free shipping on all orders</span>
+            <div class="top-links">
+                <a href="mailto:manager@chronos-store.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://wa.me/1234567890" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://instagram.com/chronos_store" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">CHRONOS</a>
+            <nav class="nav">
+                <a href="#watches">Watches</a>
+                <a href="#glasses">Glasses</a>
+                <a href="#accessories">Accessories</a>
+                <a href="#discounts">Discounts</a>
+                <a href="#seasonal">Seasonal</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="cart-toggle" id="cartToggle" aria-label="Open cart">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <h1 class="hero-title">Style <span>Defined</span></h1>
+            <p class="hero-subtitle">Watches, glasses & premium accessories for the modern man.</p>
+            <a href="#watches" class="btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Quick links -->
+    <section class="quick-links">
+        <div class="container">
+            <h2 class="section-label">Quick Links</h2>
+            <div class="quick-links-grid">
+                <a href="#watches" class="quick-link-card"><i class="fas fa-clock"></i><span>Watches</span></a>
+                <a href="#glasses" class="quick-link-card"><i class="fas fa-glasses"></i><span>Sunglasses</span></a>
+                <a href="#accessories" class="quick-link-card"><i class="fas fa-vest"></i><span>Accessories</span></a>
+                <a href="#discounts" class="quick-link-card"><i class="fas fa-tag"></i><span>Discounts</span></a>
+                <a href="#seasonal" class="quick-link-card"><i class="fas fa-snowflake"></i><span>Seasonal</span></a>
+                <a href="#reviews" class="quick-link-card"><i class="fas fa-star"></i><span>Reviews</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Watches section -->
+    <section class="products-section" id="watches">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-clock"></i> Watches</h2>
+            <div class="products-grid" data-category="watches">
+                <article class="product-card" data-id="w1" data-name="Classic Chronograph" data-price="299" data-image="⌚">
+                    <div class="product-image">⌚</div>
+                    <h3>Classic Chronograph</h3>
+                    <p class="product-price">$299.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="w2" data-name="Minimal Leather" data-price="189" data-image="⌚">
+                    <div class="product-image">⌚</div>
+                    <h3>Minimal Leather</h3>
+                    <p class="product-price">$189.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="w3" data-name="Sport Digital" data-price="149" data-image="⌚">
+                    <div class="product-image">⌚</div>
+                    <h3>Sport Digital</h3>
+                    <p class="product-price">$149.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="w4" data-name="Luxury Automatic" data-price="599" data-image="⌚">
+                    <div class="product-image">⌚</div>
+                    <h3>Luxury Automatic</h3>
+                    <p class="product-price">$599.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Glasses section -->
+    <section class="products-section alt" id="glasses">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-glasses"></i> Sunglasses & Eyewear</h2>
+            <div class="products-grid" data-category="glasses">
+                <article class="product-card" data-id="g1" data-name="Aviator Classic" data-price="129" data-image="🕶️">
+                    <div class="product-image">🕶️</div>
+                    <h3>Aviator Classic</h3>
+                    <p class="product-price">$129.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="g2" data-name="Wayfarer Pro" data-price="159" data-image="🕶️">
+                    <div class="product-image">🕶️</div>
+                    <h3>Wayfarer Pro</h3>
+                    <p class="product-price">$159.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="g3" data-name="Polarized Sport" data-price="179" data-image="🕶️">
+                    <div class="product-image">🕶️</div>
+                    <h3>Polarized Sport</h3>
+                    <p class="product-price">$179.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="g4" data-name="Blue Light Frames" data-price="89" data-image="👓">
+                    <div class="product-image">👓</div>
+                    <h3>Blue Light Frames</h3>
+                    <p class="product-price">$89.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other accessories -->
+    <section class="products-section" id="accessories">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-vest"></i> Other Accessories</h2>
+            <div class="products-grid" data-category="accessories">
+                <article class="product-card" data-id="a1" data-name="Leather Belt" data-price="79" data-image="👔">
+                    <div class="product-image">👔</div>
+                    <h3>Leather Belt</h3>
+                    <p class="product-price">$79.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="a2" data-name="Wallet Premium" data-price="95" data-image="💼">
+                    <div class="product-image">💼</div>
+                    <h3>Wallet Premium</h3>
+                    <p class="product-price">$95.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="a3" data-name="Cufflinks Set" data-price="49" data-image="📌">
+                    <div class="product-image">📌</div>
+                    <h3>Cufflinks Set</h3>
+                    <p class="product-price">$49.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card" data-id="a4" data-name="Silk Tie" data-price="65" data-image="🎀">
+                    <div class="product-image">🎀</div>
+                    <h3>Silk Tie</h3>
+                    <p class="product-price">$65.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discounts section -->
+    <section class="products-section alt" id="discounts">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-tag"></i> Discounts</h2>
+            <div class="discount-banner">
+                <span class="discount-badge">Up to 40% OFF</span>
+                <p>Selected items. Limited time.</p>
+            </div>
+            <div class="products-grid" data-category="discounts">
+                <article class="product-card discount" data-id="d1" data-name="Chronograph (Sale)" data-price="179" data-original="299" data-image="⌚">
+                    <span class="product-badge">-40%</span>
+                    <div class="product-image">⌚</div>
+                    <h3>Chronograph (Sale)</h3>
+                    <p class="product-price"><span class="old-price">$299</span> $179.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card discount" data-id="d2" data-name="Aviator (Sale)" data-price="77" data-original="129" data-image="🕶️">
+                    <span class="product-badge">-40%</span>
+                    <div class="product-image">🕶️</div>
+                    <h3>Aviator (Sale)</h3>
+                    <p class="product-price"><span class="old-price">$129</span> $77.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card discount" data-id="d3" data-name="Belt (Sale)" data-price="47" data-original="79" data-image="👔">
+                    <span class="product-badge">-40%</span>
+                    <div class="product-image">👔</div>
+                    <h3>Belt (Sale)</h3>
+                    <p class="product-price"><span class="old-price">$79</span> $47.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seasonal offers -->
+    <section class="products-section" id="seasonal">
+        <div class="container">
+            <h2 class="section-title"><i class="fas fa-snowflake"></i> Seasonal Offers</h2>
+            <div class="seasonal-banner">
+                <div class="seasonal-content">
+                    <h3>Winter Collection 2025</h3>
+                    <p>Exclusive seasonal pieces. Free shipping on orders over $100.</p>
+                    <a href="#watches" class="btn btn-outline">Explore</a>
+                </div>
+            </div>
+            <div class="products-grid" data-category="seasonal">
+                <article class="product-card seasonal" data-id="s1" data-name="Winter Chrono" data-price="249" data-image="⌚">
+                    <div class="product-image">⌚</div>
+                    <span class="seasonal-tag">Seasonal</span>
+                    <h3>Winter Chrono</h3>
+                    <p class="product-price">$249.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+                <article class="product-card seasonal" data-id="s2" data-name="Polar Sunglasses" data-price="139" data-image="🕶️">
+                    <div class="product-image">🕶️</div>
+                    <span class="seasonal-tag">Seasonal</span>
+                    <h3>Polar Sunglasses</h3>
+                    <p class="product-price">$139.00</p>
+                    <button class="btn btn-add" data-add>Add to Cart</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="reviews-rating">
+                <div class="stars">
+                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-number">4.9</span>
+                <span class="rating-label">Average rating</span>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Fast shipping, great quality. The watch exceeded my expectations."</p>
+                    <cite>— James M.</cite>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Best sunglasses I've bought. Manager was super helpful via WhatsApp."</p>
+                    <cite>— Alex K.</cite>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                    <p>"Free shipping and seasonal deals are unbeatable. Will order again."</p>
+                    <cite>— David R.</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Store details + Contact -->
+    <section class="store-details" id="contact">
+        <div class="container">
+            <h2 class="section-title">Store Details & Contact</h2>
+            <div class="store-grid">
+                <div class="store-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>Visit Us</h3>
+                    <p>123 Premium Avenue<br>City, State 10001</p>
+                </div>
+                <div class="store-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Hours</h3>
+                    <p>Mon–Fri: 9AM – 8PM<br>Sat–Sun: 10AM – 6PM</p>
+                </div>
+                <div class="store-card contact-card">
+                    <h3>Contact Manager</h3>
+                    <a href="https://wa.me/1234567890" target="_blank" rel="noopener" class="contact-link"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    <a href="https://instagram.com/chronos_store" target="_blank" rel="noopener" class="contact-link"><i class="fab fa-instagram"></i> Instagram</a>
+                    <a href="mailto:manager@chronos-store.com" class="contact-link"><i class="fas fa-envelope"></i> Email</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-col">
+                <strong>CHRONOS</strong>
+                <p>Watches, glasses & premium accessories.</p>
+                <p><i class="fas fa-truck"></i> Free shipping on all orders.</p>
+            </div>
+            <div class="footer-col">
+                <strong>Quick Links</strong>
+                <a href="#watches">Watches</a>
+                <a href="#glasses">Glasses</a>
+                <a href="#accessories">Accessories</a>
+                <a href="#discounts">Discounts</a>
+                <a href="#seasonal">Seasonal</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-col">
+                <strong>Connect</strong>
+                <a href="https://wa.me/1234567890" target="_blank" rel="noopener">WhatsApp</a>
+                <a href="https://instagram.com/chronos_store" target="_blank" rel="noopener">Instagram</a>
+                <a href="mailto:manager@chronos-store.com">Email</a>
+            </div>
+            <div class="footer-col">
+                <strong>Legal</strong>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Returns</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">&copy; 2025 CHRONOS. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- Cart drawer -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+            <p class="cart-shipping"><i class="fas fa-truck"></i> Free shipping</p>
+            <button class="btn btn-primary btn-block" id="cartCheckout">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
